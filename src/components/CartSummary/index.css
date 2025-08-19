@@ -1,0 +1,26 @@
+.summary-heading {
+  color: #616e7c;
+  font-size: 23px;
+}
+
+.total-price {
+  color: #000000;
+  font-size: 27px;
+}
+
+.product-summary {
+  color: #616e7c;
+}
+
+.summary-container {
+  align-self: flex-end;
+}
+
+.checkout-btn {
+  background-color: #0b69ff;
+  border: 0px;
+  border-radius: 7px;
+  color: #ffffff;
+  padding: 10px;
+  cursor: pointer;
+}
